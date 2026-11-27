@@ -2,12 +2,12 @@
  * @test
  * @summary Verify JAVrA dialect configuration and context isolation
  * @library /test/lib
- * @modules jdk.compiler/com.sun.tools.javac.javra
+ * @modules jdk.compiler/com.sun.tools.javac.javra.dialect
  *          jdk.compiler/com.sun.tools.javac.util
  * @run main JavraTest
  */
 
-import com.sun.tools.javac.javra.Javra;
+import com.sun.tools.javac.javra.dialect.Javra;
 import com.sun.tools.javac.util.Context;
 import com.sun.tools.javac.util.Options;
 

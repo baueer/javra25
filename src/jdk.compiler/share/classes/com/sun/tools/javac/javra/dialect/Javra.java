@@ -1,4 +1,4 @@
-package com.sun.tools.javac.javra;
+package com.sun.tools.javac.javra.dialect;
 
 import com.sun.tools.javac.util.Context;
 import com.sun.tools.javac.util.Options;
